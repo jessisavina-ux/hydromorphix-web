@@ -257,7 +257,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <section id="hero" class="relative w-full overflow-visible">
         <!-- Contenedor del fondo fotográfico + velo + borde inferior curvo suave -->
         <div class="relative w-full min-h-[660px] lg:min-h-[740px] flex items-center overflow-hidden">
-          <img src="image_7e01f0.png" alt aria-hidden="true" class="absolute inset-0 w-full h-full object-cover object-center scale-105">
+          <img src="fondo-hero.jpg" alt aria-hidden="true" class="absolute inset-0 w-full h-full object-cover object-center scale-105">
           <!-- Velo semitransparente en degradado de café cacao (#5A3A22) a azul marino (#1D3C63) -->
           <div class="absolute inset-0" style="background: linear-gradient(100deg, rgba(90, 58, 34, 0.92) 0%, rgba(90, 58, 34, 0.80) 44%, rgba(29, 60, 99, 0.62) 100%);" aria-hidden="true"></div>
 
@@ -339,7 +339,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <div class="absolute -bottom-6 left-1/2 -translate-x-1/2 w-56 h-10 rounded-full blur-xl opacity-45" style="background: radial-gradient(circle, rgba(42, 24, 12, 0.75) 0%, transparent 72%);" aria-hidden="true"></div>
 
               <!-- Barra de chocolate 3D recortada sin fondo -->
-              <img src="empaque.png" alt="Barra de chocolate artesanal envuelta en papel kraft de cáscara de cacao Hydromorphix con sello de cacao y texto Tu marca aquí" class="relative w-full rounded-2xl h-auto object-contain select-none" style="transform: perspective(1000px) rotateY(-10deg) rotateZ(4deg); filter: drop-shadow(0 24px 32px rgba(29, 17, 9, 0.42));">
+              <img src="empaque.png" alt="Barra de chocolate artesanal envuelta en papel kraft de cáscara de cacao Hydromorphix con sello de cacao y texto Tu marca aquí" class="relative w-full h-auto object-contain select-none" style="transform: perspective(1000px) rotateY(-10deg) rotateZ(4deg); filter: drop-shadow(0 24px 32px rgba(29, 17, 9, 0.42)); max-height: 560px; width: auto; margin: 0 auto;">
             </div>
           </div>
         </div>
@@ -503,7 +503,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin relative z-10">
           <!-- Caja del empaque recortada sin fondo en la esquina superior izquierda, montada sobre el borde superior -->
           <div class="relative mb-12 pt-16 sm:pt-0">
-            <img src="caja.png" alt="Caja de empaque de cáscara de cacao Hydromorphix con faja kraft y sello de chocolate" class="pointer-events-none select-none w-[220px] sm:w-[250px] lg:w-[310px] h-auto absolute left-0 -top-28 sm:-top-32 lg:-top-36 -rotate-6 z-20" style="filter: drop-shadow(0 18px 26px rgba(24, 13, 6, 0.38));">
+            <img src="caja.png" alt="Caja de empaque de cáscara de cacao Hydromorphix con faja kraft y sello de chocolate" class="pointer-events-none select-none w-[220px] sm:w-[250px] lg:w-[310px] h-auto rounded-xl absolute left-0 -top-28 sm:-top-32 lg:-top-36 -rotate-6 z-20" style="filter: drop-shadow(0 18px 26px rgba(24, 13, 6, 0.38));">
 
             <div class="sm:pl-[270px] lg:pl-[340px]">
               <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-[#F3E6D8]">Cómo funciona</span>
