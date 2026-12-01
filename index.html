@@ -188,7 +188,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <a href="#contacto" class="font-label text-label-lg text-hydromorphix-navy hover:text-hydromorphix-blue transition-colors duration-state-change">Contacto</a>
         </nav>
 
-        <a href="#contacto" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-gutter-lg py-2.5 rounded-full border-2 border-transparent bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-hydromorphix-navy transition-colors duration-state-change shrink-0 whitespace-nowrap">
+        <a href="https://wa.me/593987869345?text=Hola%20Hydromorphix%2C%20quiero%20una%20muestra%20de%20sus%20envolturas%20de%20c%C3%A1scara%20de%20cacao%20para%20mi%20chocolate." target="_blank" rel="noopener" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-gutter-lg py-2.5 rounded-full border-2 border-transparent bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-hydromorphix-navy transition-colors duration-state-change shrink-0 whitespace-nowrap">
           <span data-design-text-token="label-lg">Quiero una muestra</span>
         </a>
       </div>
@@ -285,7 +285,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 </p>
 
                 <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
-                  <a href="#contacto" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-gutter-lg py-3 rounded-full border-2 border-transparent bg-[#1E74B8] text-pure-white font-label text-label-lg hover:bg-[#165991] transition-colors duration-state-change whitespace-nowrap shadow-md">
+                  <a href="https://wa.me/593987869345?text=Hola%20Hydromorphix%2C%20quiero%20una%20muestra%20de%20sus%20envolturas%20de%20c%C3%A1scara%20de%20cacao%20para%20mi%20chocolate." target="_blank" rel="noopener" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-gutter-lg py-3 rounded-full border-2 border-transparent bg-[#1E74B8] text-pure-white font-label text-label-lg hover:bg-[#165991] transition-colors duration-state-change whitespace-nowrap shadow-md">
                     <span data-design-text-token="label-lg">Quiero una muestra</span>
                   </a>
                   <a href="#cuaderno" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-gutter-lg py-3 rounded-full bg-transparent text-pure-white border-2 border-pure-white font-label text-label-lg hover:bg-white/15 transition-colors duration-state-change whitespace-nowrap">
@@ -1141,7 +1141,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </p>
           </div>
 
-          <form class="lg:col-span-6 bg-white rounded-xl shadow-lg p-gutter-lg md:p-gutter-xl grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+          <form id="form-muestra" class="lg:col-span-6 bg-white rounded-xl shadow-lg p-gutter-lg md:p-gutter-xl grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
             <label class="flex flex-col gap-gutter-xs">
               <span data-design-text-token="label-lg" class="font-label text-label-lg text-hydromorphix-navy">Nombre</span>
               <input type="text" placeholder="Tu nombre" class="w-full rounded-sm border border-light-outline-variant px-gutter-md py-2.5 text-body-md text-hydromorphix-navy focus:border-light-primary focus:ring-1 focus:ring-light-primary">
@@ -1194,7 +1194,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </div>
 
         <div class="lg:col-span-4 flex flex-col gap-gutter-xs">
-          <p data-design-text-token="body-md" class="font-body text-body-md text-pure-white">WhatsApp 0987869345</p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-pure-white"><a href="https://wa.me/593987869345?text=Hola%20Hydromorphix%2C%20quiero%20una%20muestra%20de%20sus%20envolturas%20de%20c%C3%A1scara%20de%20cacao%20para%20mi%20chocolate." target="_blank" rel="noopener" class="underline">WhatsApp 0987869345</a></p>
           <p data-design-text-token="body-md" class="font-body text-body-md text-pure-white">Instagram @hydromorphix.tech</p>
           <p data-design-text-token="body-md" class="font-body text-body-md text-pure-white">TikTok @hydromorphix</p>
         </div>
@@ -1223,4 +1223,19 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   </script>
 
 
+<script>
+(function(){
+  var f=document.getElementById('form-muestra'); if(!f) return;
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=[].map.call(f.querySelectorAll('input'),function(i){return (i.value||'').trim();});
+    var t='Hola Hydromorphix, quiero una muestra de sus envolturas de cáscara de cacao.';
+    if(v[0]) t+='\nNombre: '+v[0];
+    if(v[1]) t+='\nMarca de chocolate: '+v[1];
+    if(v[2]) t+='\nCiudad: '+v[2];
+    if(v[3]) t+='\nMi WhatsApp: '+v[3];
+    window.open('https://wa.me/593987869345?text='+encodeURIComponent(t),'_blank');
+  });
+})();
+</script>
 </body></html>
